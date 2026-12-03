@@ -152,3 +152,6 @@ body .kb-soon{background:#eef2fd;box-shadow:inset 0 0 0 1px #c5d2f3}
 body .kb-ph b{color:#14275e}
 body .kb-md a.p{background:linear-gradient(135deg,#4a74dc,#2450b8);color:#fff}
 body .kb-md button{color:#24408f}
+/* Etiqueta de oferta: se ajusta en pantallas angostas sin partir las frases */
+body .kb-ofr{display:inline-flex;flex-wrap:wrap;justify-content:center;align-items:center;gap:2px 8px;text-align:center;line-height:1.35;border-radius:20px;padding:8px 16px}
+body .kb-ofr b,body .kb-ofr span{white-space:nowrap}
