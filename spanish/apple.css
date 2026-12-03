@@ -155,3 +155,8 @@ body .kb-md button{color:#24408f}
 /* Etiqueta de oferta: se ajusta en pantallas angostas sin partir las frases */
 body .kb-ofr{display:inline-flex;flex-wrap:wrap;justify-content:center;align-items:center;gap:2px 8px;text-align:center;line-height:1.35;border-radius:20px;padding:8px 16px}
 body .kb-ofr b,body .kb-ofr span{white-space:nowrap}
+/* Cinta diagonal de oferta en la tarjeta con imagen */
+body .kb-item.has-img{position:relative;overflow:hidden}
+body .kb-ribbon{position:absolute;z-index:3;top:32px;right:-48px;width:200px;transform:rotate(45deg);transform-origin:center;display:flex;flex-direction:column;align-items:center;justify-content:center;padding:5px 0 6px;background:linear-gradient(180deg,#a02a4b,#7a1d38);color:#fff;text-align:center;box-shadow:0 4px 12px rgba(0,0,0,.35);border-top:1px solid rgba(255,255,255,.55);border-bottom:1px solid rgba(255,255,255,.55);pointer-events:none}
+body .kb-ribbon span{font:800 11px/1.2 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Arial,sans-serif;letter-spacing:.05em;text-transform:uppercase}
+body .kb-ribbon small{font:600 9px/1.2 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Arial,sans-serif;letter-spacing:.1em;text-transform:uppercase;opacity:.92;margin-top:1px}
