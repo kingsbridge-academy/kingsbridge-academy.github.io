@@ -1,6 +1,6 @@
 /* Interruptor de compras. Para ABRIR las ventas cambia  OPEN=false  por  OPEN=true  y publica. */
 (function(){
-var OPEN=false;
+var OPEN=false;var cs=document.currentScript;
 if(OPEN)return;
 var css=document.createElement('style');
 css.textContent='.kb-soon{max-width:760px;margin:0 auto;padding:14px 18px;background:#161d4a;border:1px solid #e2ba68;border-radius:6px;color:#fff;text-align:center;font:15px/1.6 system-ui,sans-serif}.kb-soon b{color:#e2ba68}'
@@ -19,7 +19,7 @@ document.addEventListener('DOMContentLoaded',function(){
  m.addEventListener('click',function(e){if(e.target===m||e.target.tagName==='BUTTON')hide()});
  document.addEventListener('keydown',function(e){if(e.key==='Escape')hide()});
  var t=document.querySelector('.kb-top');
- if(t){var n=document.createElement('div');n.style.cssText='padding:18px 16px 0';n.innerHTML='<div class="kb-soon"><b>Purchases open soon.</b> We are finishing this offer. You can already try the practice for free.</div>';t.parentNode.insertBefore(n,t.nextSibling)}
+ if(t&&!(cs&&cs.hasAttribute('data-no-banner'))){var n=document.createElement('div');n.style.cssText='padding:18px 16px 0';n.innerHTML='<div class="kb-soon"><b>Purchases open soon.</b> We are finishing this offer. You can already try the practice for free.</div>';t.parentNode.insertBefore(n,t.nextSibling)}
 });
 document.addEventListener('click',function(e){
  var a=e.target.closest&&e.target.closest('a[href*="paypal.com"]');
