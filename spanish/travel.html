@@ -248,12 +248,12 @@ body .kb-item.has-img>h3{grid-area:h;padding-right:0}
 body .kb-item.has-img>.kb-pr{grid-area:pr}
 body .kb-item.has-img>p{grid-area:p;padding-right:0}
 body .kb-item.has-img>.kb-ofr{grid-area:ofr}
-body .kb-item.has-img>div[id^=paypal-container]{grid-area:pp!important;align-self:center;margin:52px 0 24px!important;padding-right:28px;min-height:460px}
+body .kb-item.has-img>div[id^=paypal-container]{grid-area:pp!important;align-self:center;margin:52px 0 24px!important;padding-right:28px}
 body .kb-item.has-img>.kb-ofr b{font-size:10px;padding:8px 10px}
 body .kb-item.has-img>.kb-ofr span{font-size:12.5px;padding:8px 12px}
 body .kb-shop:has(.kb-item.has-img){max-width:1080px}
 }
-@media(max-width:899px){body .kb-item.has-img>div[id^=paypal-container]{min-height:430px}}
+body .kb-item.has-img{transition:opacity .35s ease}body .kb-item.has-img.kb-wait{opacity:0}
 </style>
 <style id="kb-hd">
 #kb-menu .in{min-height:70px}
@@ -325,6 +325,7 @@ body .kb-shop:has(.kb-item.has-img){max-width:1080px}
           hostedButtonId: "JX73JRKGYKFZQ",
         }).render("#paypal-container-JX73JRKGYKFZQ")
       </script>
+      <script>(function(){var k=document.querySelector('.kb-item.has-img'),c=document.querySelector('[id^=paypal-container]');if(!k||!c)return;k.classList.add('kb-wait');var d=0,l=0,s=0;function v(){if(d)return;d=1;k.classList.remove('kb-wait')}var t=setInterval(function(){var h=c.offsetHeight;if(h>60&&h===l){if(++s>=3){clearInterval(t);v()}}else s=0;l=h},150);setTimeout(function(){clearInterval(t);v()},5000)})();</script>
     </div>
   </div>
   <p class="kb-note" style="text-align:center;margin-top:16px">Secure payment with PayPal &middot; <a href="payment.html">How payment works</a><br>Sold by Kingsbridge English Academy, registered business (Chamber of Commerce of Colombia, No. 26385)</p>
