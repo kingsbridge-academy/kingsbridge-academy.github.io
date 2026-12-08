@@ -241,14 +241,16 @@ body .kb-ofr span{font-size:12px;padding:7px 10px;white-space:normal;line-height
 body .kb-ofr{border-radius:14px}
 }
 @media(min-width:900px){
-body .kb-item.has-img{grid-template-columns:30% 1fr;grid-template-rows:minmax(40px,1fr) auto auto auto auto auto minmax(28px,1fr);grid-template-areas:"img ." "img h" "img pr" "img p" "img ofr" "img pp" "img .";column-gap:34px;max-width:960px}
+body .kb-item.has-img{grid-template-columns:23% 1fr 320px;grid-template-rows:minmax(36px,1fr) auto auto auto auto minmax(28px,1fr);grid-template-areas:"img . pp" "img h pp" "img pr pp" "img p pp" "img ofr pp" "img . pp";column-gap:30px;max-width:1080px}
 body .kb-item.has-img .kb-img{grid-area:img}
-body .kb-item.has-img>h3{grid-area:h;padding-right:40px}
+body .kb-item.has-img>h3{grid-area:h;padding-right:0}
 body .kb-item.has-img>.kb-pr{grid-area:pr}
-body .kb-item.has-img>p{grid-area:p;padding-right:40px}
+body .kb-item.has-img>p{grid-area:p;padding-right:0}
 body .kb-item.has-img>.kb-ofr{grid-area:ofr}
-body .kb-item.has-img>div[id^=paypal-container]{grid-area:pp!important;margin-top:18px!important;padding-right:40px;min-height:330px}
-body .kb-shop:has(.kb-item.has-img){max-width:960px}
+body .kb-item.has-img>div[id^=paypal-container]{grid-area:pp!important;align-self:center;margin:52px 0 24px!important;padding-right:28px;min-height:400px}
+body .kb-item.has-img>.kb-ofr b{font-size:10px;padding:8px 10px}
+body .kb-item.has-img>.kb-ofr span{font-size:12.5px;padding:8px 12px}
+body .kb-shop:has(.kb-item.has-img){max-width:1080px}
 }
 @media(max-width:899px){body .kb-item.has-img>div[id^=paypal-container]{min-height:400px}}
 </style>
