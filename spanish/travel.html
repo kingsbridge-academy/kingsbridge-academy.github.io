@@ -248,18 +248,28 @@ body .kb-ofr span{font-size:12px;padding:7px 10px;white-space:normal;line-height
 body .kb-ofr{border-radius:14px}
 }
 @media(min-width:900px){
-body .kb-item.has-img{grid-template-columns:23% 1fr 320px;grid-template-rows:minmax(36px,1fr) auto auto auto auto minmax(28px,1fr);grid-template-areas:"img . pp" "img h pp" "img pr pp" "img p pp" "img ofr pp" "img . pp";column-gap:30px;max-width:1080px}
+body .kb-item.has-img{grid-template-columns:23% 1fr 320px;grid-template-rows:minmax(36px,1fr) auto auto auto auto minmax(28px,1fr);grid-template-areas:"img . pp" "img h pp" "img inc pp" "img ofr pp" "img . pp" "img . pp";column-gap:30px;max-width:1080px}
 body .kb-item.has-img .kb-img{grid-area:img}
 body .kb-item.has-img>h3{grid-area:h;padding-right:0}
-body .kb-item.has-img>.kb-pr{grid-area:pr}
+body .kb-item.has-img>.kb-pr{grid-area:auto}
+body .kb-item.has-img>.kb-inc{grid-area:inc;padding-right:0}
 body .kb-item.has-img>p{grid-area:p;padding-right:0}
 body .kb-item.has-img>.kb-ofr{grid-area:ofr}
-body .kb-item.has-img>div[id^=paypal-container]{grid-area:pp!important;align-self:center;margin:52px 0 24px!important;padding-right:28px}
+body .kb-item.has-img>div[id^=paypal-container]{grid-area:pp!important;align-self:center;margin:52px 28px 24px 0!important}
 body .kb-item.has-img>.kb-ofr b{font-size:10px;padding:8px 10px}
 body .kb-item.has-img>.kb-ofr span{font-size:12.5px;padding:8px 12px}
 body .kb-shop:has(.kb-item.has-img){max-width:1080px}
 }
 body .kb-item.has-img{transition:opacity .35s ease}body .kb-item.has-img.kb-wait{opacity:0}
+body .kb-item.has-img>.kb-pr{display:none}
+.kb-inc{list-style:none;margin:12px 0 0;padding:0;display:grid;gap:7px;font:500 14px/1.35 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Arial,sans-serif;color:#3a3a40}
+.kb-inc li{display:flex;align-items:flex-start;gap:9px}
+.kb-inc li::before{content:"";flex:none;width:17px;height:17px;margin-top:1px;border-radius:50%;background:#8a2340 url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Cpath d='M4 8.5l2.5 2.5L12 5.5' fill='none' stroke='%23fff' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") center/13px no-repeat}
+@media(max-width:899px){body .kb-item.has-img>.kb-inc{grid-column:2;grid-row:3;padding-right:30px}}
+body .kb-item.has-img>p{display:none}
+body .kb-item.has-img>div[id^=paypal-container]{background:#fff;border-radius:18px;box-shadow:0 0 0 1px rgba(138,35,64,.18),0 14px 30px -22px rgba(0,0,0,.35);padding:16px 16px 8px!important;box-sizing:border-box}
+body .kb-item.has-img>div[id^=paypal-container]::before{content:"Secure checkout";display:block;font:700 11px/1 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Arial,sans-serif;letter-spacing:.14em;text-transform:uppercase;color:#8a2340;margin-bottom:12px;padding-bottom:12px;border-bottom:1px solid #efe3e7}
+@media(max-width:600px){body .kb-item.has-img>h3{grid-row:2}body .kb-item.has-img>.kb-inc{grid-row:3;padding-right:14px;font-size:12.5px;gap:5px}body .kb-item.has-img>div[id^=paypal-container]{margin:12px 14px 0!important;padding:12px 12px 6px!important}}
 </style>
 <style id="kb-hd">
 #kb-menu .in{min-height:70px}
@@ -324,6 +334,7 @@ body .kb-item.has-img{transition:opacity .35s ease}body .kb-item.has-img.kb-wait
       <figure class="kb-img" style="margin:0"><div class="kb-flag"><span class="kb-flag-f"><svg viewBox="0 0 60 30" width="28" height="14" aria-hidden="true"><clipPath id="kbuk"><path d="M30,15 h30 v15 z v15 h-30 z h-30 v-15 z v-15 h30 z"/></clipPath><path d="M0,0 v30 h60 v-30 z" fill="#012169"/><path d="M0,0 L60,30 M60,0 L0,30" stroke="#fff" stroke-width="6"/><path d="M0,0 L60,30 M60,0 L0,30" clip-path="url(#kbuk)" stroke="#C8102E" stroke-width="4"/><path d="M30,0 v30 M0,15 h60" stroke="#fff" stroke-width="10"/><path d="M30,0 v30 M0,15 h60" stroke="#C8102E" stroke-width="6"/></svg><svg viewBox="0 0 30 20" width="21" height="14" aria-hidden="true"><rect width="30" height="20" fill="#AA151B"/><rect y="5" width="30" height="10" fill="#F1BF00"/></svg></span><span class="kb-flag-t">Spanish made for English speakers</span></div><img src="img/travel-spanish.jpg" width="800" height="805" alt="Travel Spanish by Kingsbridge English Academy: notebook, phone and headphones on a wooden table with the Amazon river in the background" loading="lazy"></figure>
       <h3><span class="kb-tag">Best for trips</span><br>Travel Spanish</h3><div class="kb-pr"><small>US$</small>19</div>
       <p>60 essential phrases for your trip to Colombia and the Amazon, with audio, pronunciation and quizzes.</p>
+      <ul class="kb-inc"><li>60 essential phrases</li><li>Audio and pronunciation for English speakers</li><li>Short quizzes to lock it in</li></ul>
       <div class="kb-ofr"><b>Launch offer</b> <span>6 months instead of 4</span></div>
       <div id="paypal-container-JX73JRKGYKFZQ" style="grid-column:1/3;margin-top:10px"></div>
       <script>
