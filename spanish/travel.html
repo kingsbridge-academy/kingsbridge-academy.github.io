@@ -208,6 +208,11 @@ html{scroll-padding-top:calc(min(100vw,1100px)*.245 + 60px)}
 </style>
 <link rel="stylesheet" href="apple.css">
 <style id="kb-hz">
+body .kb-item.has-img figure.kb-img{display:block;padding:0;overflow:hidden;background:#fff}
+body .kb-item.has-img figure.kb-img img{display:block;width:100%;height:auto}
+.kb-flag{display:flex;align-items:center;gap:8px;padding:8px 10px;background:linear-gradient(90deg,#1a3fa6,#2350c8);color:#fff;font:700 10.5px/1.2 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Arial,sans-serif;letter-spacing:.06em;text-transform:uppercase}
+.kb-flag-f{display:flex;gap:4px;flex:none}.kb-flag-f svg{display:block;border-radius:2px;box-shadow:0 0 0 1px rgba(255,255,255,.5)}
+@media(max-width:600px){.kb-flag{flex-direction:column;align-items:flex-start;gap:5px;padding:6px 7px;font-size:8.5px;letter-spacing:.03em}}
 body .kb-item.hot.has-img{background:url(img/watermark-travel.svg) 0 0/420px 260px repeat,linear-gradient(160deg,#fffaf0,#fff1cf)}
 body .kb-ofr{display:inline-flex;flex-wrap:nowrap;align-items:stretch;justify-self:start;gap:0;padding:0;overflow:hidden;border-radius:999px;background:#fff;box-shadow:inset 0 0 0 1px rgba(138,35,64,.45);line-height:1;text-align:left;max-width:100%}
 body .kb-ofr b{display:flex;align-items:center;background:#8a2340;color:#fff;font:700 10.5px/1 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Arial,sans-serif;letter-spacing:.12em;text-transform:uppercase;padding:9px 12px;white-space:nowrap}
@@ -316,7 +321,7 @@ body .kb-item.has-img{transition:opacity .35s ease}body .kb-item.has-img.kb-wait
   <div class="kb-shop">
     <div class="kb-item hot has-img">
       <div class="kb-ribbon" role="note" aria-label="Launch offer: 2 extra months free until January 31"><span>2 extra<br>months free</span><small>until Jan 31</small></div>
-      <img class="kb-img" src="img/travel-spanish.jpg" width="800" height="805" alt="Travel Spanish by Kingsbridge English Academy: notebook, phone and headphones on a wooden table with the Amazon river in the background" loading="lazy">
+      <figure class="kb-img" style="margin:0"><div class="kb-flag"><span class="kb-flag-f"><svg viewBox="0 0 60 30" width="28" height="14" aria-hidden="true"><clipPath id="kbuk"><path d="M30,15 h30 v15 z v15 h-30 z h-30 v-15 z v-15 h30 z"/></clipPath><path d="M0,0 v30 h60 v-30 z" fill="#012169"/><path d="M0,0 L60,30 M60,0 L0,30" stroke="#fff" stroke-width="6"/><path d="M0,0 L60,30 M60,0 L0,30" clip-path="url(#kbuk)" stroke="#C8102E" stroke-width="4"/><path d="M30,0 v30 M0,15 h60" stroke="#fff" stroke-width="10"/><path d="M30,0 v30 M0,15 h60" stroke="#C8102E" stroke-width="6"/></svg><svg viewBox="0 0 30 20" width="21" height="14" aria-hidden="true"><rect width="30" height="20" fill="#AA151B"/><rect y="5" width="30" height="10" fill="#F1BF00"/></svg></span><span class="kb-flag-t">Spanish made for English speakers</span></div><img src="img/travel-spanish.jpg" width="800" height="805" alt="Travel Spanish by Kingsbridge English Academy: notebook, phone and headphones on a wooden table with the Amazon river in the background" loading="lazy"></figure>
       <h3><span class="kb-tag">Best for trips</span><br>Travel Spanish</h3><div class="kb-pr"><small>US$</small>19</div>
       <p>60 essential phrases for your trip to Colombia and the Amazon, with audio, pronunciation and quizzes.</p>
       <div class="kb-ofr"><b>Launch offer</b> <span>6 months instead of 4</span></div>
