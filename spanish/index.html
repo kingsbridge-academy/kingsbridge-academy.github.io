@@ -305,6 +305,11 @@ html{scroll-padding-top:calc(min(100vw,1100px)*.245 + 60px)}
 :is(.kb-pk-hot,.kb-pk-trv,.kb-pk-lvl) .kb-pk-b{grid-area:b;align-self:end;margin-top:18px}
 .kb-pk-c.kb-pk-lvl{grid-template-areas:"art tag" "art h" "art d" "art pr" "art n" "art of" "art ." "ft b";grid-template-rows:auto auto auto auto auto auto 1fr auto}
 .kb-pk-c.kb-pk-lvl .kb-pk-of{margin-top:18px}
+.kb-pk-c.kb-pk-trv{grid-template-columns:34% 1fr 1fr;grid-template-areas:"art tag of" "art h of" "art d ft" "art pr ft" "art n b" "art . .";grid-template-rows:auto auto auto auto auto 1fr;column-gap:34px}
+.kb-pk-c.kb-pk-trv .kb-pk-art{align-self:center}
+.kb-pk-c.kb-pk-trv .kb-pk-of{margin-top:0;align-self:start}
+.kb-pk-c.kb-pk-trv .kb-pk-ft{margin-top:14px;align-self:start}
+.kb-pk-c.kb-pk-trv .kb-pk-b{align-self:end;margin-top:14px;justify-self:stretch}
 .kb-pk-body{padding:34px 40px 32px}
 .kb-pk-c h3{font-size:2rem}
 .kb-pk-pr{font-size:4.4rem}
